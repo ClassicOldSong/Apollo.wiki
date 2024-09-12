@@ -18,7 +18,7 @@ Here is a list of sample commands that can be configured in Apollo. You can easi
 | Sleep Computer   | `RUNDLL32.EXE powrprof.dll,SetSuspendState 0,1,0`          | false    |
 | Shutdown         | `shutdown /s /f /t 0`                                      | true     |
 | Restart          | `shutdown /r /f /t 0`                                      | true     |
-| Task Manager     | `"C:\Windows\System32\Taskmgr.exe"`                        | false    |
+| Task Manager     | `"C:\Windows\System32\Taskmgr.exe"`                        | true     |
 | Open Notepad     | `notepad.exe`                                              | false    |
 | Open File Explorer | `"C:\Windows\explorer.exe"`                              | false    |
 
