@@ -6,7 +6,7 @@ Each Server Command has three key components:
 
 - **Command Name**: The name that appears on the client-side UI, allowing the user to easily identify the action.
 - **Command Value**: The actual command executed on the client's system. If the command contains spaces (like a file path), it must be enclosed in double quotes.
-- **Elevated**: A checkbox indicating whether the command needs to be run with administrator privileges (e.g., for tasks like modifying system settings or running certain applications that require admin rights).
+- **Elevated**: Specifies whether the command needs to be run with administrator privileges (e.g., for tasks like modifying system settings or running certain applications that require admin rights). This can be set to `true` or `false`.
 
 ### Example Commands
 
@@ -28,3 +28,12 @@ To ensure your computer properly enters sleep mode while still allowing Wake-on-
 powercfg /hibernate off
 ```
 This ensures hibernation is disabled, which is necessary for proper sleep functionality and WOL support.
+
+### AutoHotKey Support
+Apollo also supports the use of **[AutoHotKey](https://www.autohotkey.com/)** scripts as command values. AutoHotKey can be used to automate repetitive tasks, create keyboard shortcuts, or execute complex actions. Simply reference the AutoHotKey script's executable or use the script file path as the command value in the configuration. Make sure to quote the path if it contains spaces. For example:
+
+| Command Name     | Command Value                                              | Elevated |
+|------------------|------------------------------------------------------------|----------|
+| Start Script     | `"C:\Scripts\my_automation_script.ahk"`                    | false    |
+
+AutoHotKey provides additional flexibility, allowing for a wide range of customizations and automations. Make sure you have AutoHotKey installed when using AHK scripts.
