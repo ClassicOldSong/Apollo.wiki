@@ -12,4 +12,5 @@ Currently supported permissions:
 |                |                  | Mouse Input        |
 |                |                  | Keyboard Input     |
 
-The ***first client*** paired with Apollo will be granted with ***ALL*** available permissions, then ***other newly paired clients*** will only be granted with `View Streams` and `List Apps` permissions by default. If you want to launch apps with newly paired clients, you have to grant `Launch Apps` permission manually.
+> [!NOTE]
+> The ***first client*** paired with Apollo will be granted with ***ALL*** available permissions, then ***other newly paired clients*** will only be granted with `View Streams` and `List Apps` permissions by default. If you want to launch apps with newly paired clients, you have to grant `Launch Apps` permission manually.
