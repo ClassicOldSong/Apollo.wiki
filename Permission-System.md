@@ -6,9 +6,9 @@ Currently supported permissions:
 
 | Action         | Operation        | Input                  |
 |----------------|------------------|------------------------|
-| List Apps      | Server Command   | Controller Input       |
-| View Streams (contains List Apps)   |                  | Touch Input |
-| Launch Apps (contains View Apps)    |                  | Pen Input   |
+| List Apps      | Clipboard Set    | Controller Input       |
+| View Streams (contains List Apps)   | Clipboard Read   | Touch Input |
+| Launch Apps (contains View Apps)    | Server Command   | Pen Input   |
 |                |                  | Mouse Input        |
 |                |                  | Keyboard Input     |
 
