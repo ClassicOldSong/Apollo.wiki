@@ -15,7 +15,7 @@ Here is a list of sample commands that can be configured in Apollo. You can easi
 | Command Name     | Command Value                                              | Elevated |
 |------------------|------------------------------------------------------------|----------|
 | Calculator       | `calc.exe`                                                 | false    |
-| Sleep Computer   | `RUNDLL32.EXE powrprof.dll,SetSuspendState 0,1,0`          | false    |
+| Sleep Computer   | `rundll32.exe powrprof.dll,SetSuspendState 0,1,0`          | false    |
 | Shutdown         | `shutdown /s /f /t 0`                                      | true     |
 | Restart          | `shutdown /r /f /t 0`                                      | true     |
 | Task Manager     | `"C:\Windows\System32\Taskmgr.exe"`                        | true     |
