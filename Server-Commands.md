@@ -34,6 +34,8 @@ This ensures hibernation is disabled, which is necessary for proper sleep functi
 ### Note on Unlock Computer Command
 Running this command will terminate all current connections immediately, but you'll be able to connect back with the computer unlocked shortly. If you're using this command, **please make sure you have limited the "Server Command" permission to untrusted devices, as with this command, it doesn't need your password/pin to unlock your computer!**
 
+This script may not work on Home versions of Windows. [Source](https://steamcommunity.com/groups/homestream/discussions/0/617335934139051123)
+
 ### AutoHotKey Support
 Apollo also supports the use of **[AutoHotKey](https://www.autohotkey.com/)** scripts as command values. AutoHotKey can be used to automate repetitive tasks, create keyboard shortcuts, or execute complex actions. Simply reference the AutoHotKey script's executable or use the script file path as the command value in the configuration. Make sure to quote the path if it contains spaces. For example:
 
