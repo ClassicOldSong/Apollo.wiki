@@ -31,8 +31,8 @@ powercfg /hibernate off
 ```
 This ensures hibernation is disabled, which is necessary for proper sleep functionality and WOL support.
 
-### Note on Unlock Computer Command
-Running this command will terminate all current connections immediately, but you'll be able to connect back with the computer unlocked shortly. If you're using this command, **please make sure you have limited the "Server Command" permission to untrusted devices, as with this command, it doesn't need your password/pin to unlock your computer!**
+### Notes on Unlock Computer Command
+Running this command will terminate all current connections immediately, but you'll be able to connect back with the computer unlocked shortly. If you're using this command, **please make sure you have disabled the "Server Command" permission for untrusted devices, as with this command, it doesn't need your password/pin to unlock your computer!**
 
 This script may not work on Home versions of Windows. [Source](https://steamcommunity.com/groups/homestream/discussions/0/617335934139051123)
 
