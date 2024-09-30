@@ -32,7 +32,7 @@ powercfg /hibernate off
 This ensures hibernation is disabled, which is necessary for proper sleep functionality and WOL support.
 
 ### Note on Unlock Computer Command
-Running this command will terminate all current connections immediately, but you'll be able to connect back with the computer unlocked. If you're using this command, **please make sure you have limited the "Server Command" permission to untrusted devices, as with this command, it doesn't need your password/pin to unlock your computer!**
+Running this command will terminate all current connections immediately, but you'll be able to connect back with the computer unlocked shortly. If you're using this command, **please make sure you have limited the "Server Command" permission to untrusted devices, as with this command, it doesn't need your password/pin to unlock your computer!**
 
 ### AutoHotKey Support
 Apollo also supports the use of **[AutoHotKey](https://www.autohotkey.com/)** scripts as command values. AutoHotKey can be used to automate repetitive tasks, create keyboard shortcuts, or execute complex actions. Simply reference the AutoHotKey script's executable or use the script file path as the command value in the configuration. Make sure to quote the path if it contains spaces. For example:
