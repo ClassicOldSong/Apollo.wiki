@@ -21,6 +21,8 @@ Here is a list of sample commands that can be configured in Apollo. You can easi
 | Task Manager     | `"C:\Windows\System32\Taskmgr.exe"`                        | true     |
 | Open Notepad     | `notepad.exe`                                              | false    |
 | Open File Explorer | `"C:\Windows\explorer.exe"`                              | false    |
+| Lock Computer    | `rundll32.exe user32.dll, LockWorkStation`                 | false    |
+| Unlock Computer  | `powershell -NoProfile -ExecutionPolicy unrestricted -Command "tsdiscon ((quser $env:USERNAME \| select -Skip 1) -split '\s+')[2]; sleep 1; tscon ((quser $env:USERNAME \| select -Skip 1) -split '\s+')[1] /dest:console"` | true |
 
 ### Notes on Sleep Command
 To ensure your computer properly enters sleep mode while still allowing Wake-on-LAN (WOL), run the following command from an Administrator-privileged CMD or PowerShell once:
@@ -28,6 +30,9 @@ To ensure your computer properly enters sleep mode while still allowing Wake-on-
 powercfg /hibernate off
 ```
 This ensures hibernation is disabled, which is necessary for proper sleep functionality and WOL support.
+
+### Note on Unlock Computer Command
+This command will disconnect your connection immediately, but you'll be able to connect back with the computer unlocked. If you're using this command, **please make sure you have limited the "Server Command" permission to untrusted devices, as with this command, it doesn't need your password/pin to unlock your computer!**
 
 ### AutoHotKey Support
 Apollo also supports the use of **[AutoHotKey](https://www.autohotkey.com/)** scripts as command values. AutoHotKey can be used to automate repetitive tasks, create keyboard shortcuts, or execute complex actions. Simply reference the AutoHotKey script's executable or use the script file path as the command value in the configuration. Make sure to quote the path if it contains spaces. For example:
