@@ -22,7 +22,7 @@ Here is a list of sample commands that can be configured in Apollo. You can easi
 | Open Notepad     | `notepad.exe`                                              | false    |
 | Open File Explorer | `"C:\Windows\explorer.exe"`                              | false    |
 | Lock Computer    | `rundll32.exe user32.dll, LockWorkStation`                 | false    |
-| Unlock Computer  | `powershell -NoProfile -ExecutionPolicy unrestricted -Command "tsdiscon ((quser $env:USERNAME \| select -Skip 1) -split '\s+')[2]; sleep 1; tscon ((quser $env:USERNAME \| select -Skip 1) -split '\s+')[1] /dest:console"` | true |
+| Unlock Computer  | `powershell -NoProfile -ExecutionPolicy unrestricted -Command "if (tasklist \| findstr -i logonui) { tsdiscon ((quser $env:USERNAME \| select -Skip 1) -split '\\s+')[2]; sleep 1; tscon ((quser $env:USERNAME \| select -Skip 1) -split '\\s+')[1] /dest:console }"` | true |
 
 ### Notes on Sleep Command
 To ensure your computer properly enters sleep mode while still allowing Wake-on-LAN (WOL), run the following command from an Administrator-privileged CMD or PowerShell once:
