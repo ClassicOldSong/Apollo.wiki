@@ -36,6 +36,8 @@ Running this command will terminate all current connections immediately, but you
 
 This script may not work on Home versions of Windows. [Source](https://steamcommunity.com/groups/homestream/discussions/0/617335934139051123)
 
+You can make the unlock process more automatic by using Global Prepare Commands: https://github.com/ClassicOldSong/Apollo/wiki/Auto-lock-unlock-Windows
+
 ### AutoHotKey Support
 Apollo also supports the use of **[AutoHotKey](https://www.autohotkey.com/)** scripts as command values. AutoHotKey can be used to automate repetitive tasks, create keyboard shortcuts, or execute complex actions. Simply reference the AutoHotKey script's executable or use the script file path as the command value in the configuration. Make sure to quote the path if it contains spaces. For example:
 
