@@ -17,4 +17,4 @@ powershell -NoProfile -ExecutionPolicy unrestricted -Command "if (Test-Path '$en
 > [!WARNING]
 > Make sure you have disabled `Launch Apps` permission for untrusted clients, as this script can unlock your computer without a password.
 
-The command will try to unlock the computer when you start streaming, and lock the computer once you exit your program. If unlocked, you'll disconnect from the stream, then you can strat streaming again and you'll be connected in unlocked state.
+The command will try to unlock the computer when you start streaming, and lock the computer once you exit your program. When unlocked, you'll disconnect from the stream, then you can strat streaming again and you'll be connected in unlocked state.
