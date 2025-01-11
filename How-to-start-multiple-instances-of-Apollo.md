@@ -33,3 +33,5 @@ To run multiple instances of Apollo, follow these steps:
 
 5. **Start additional instances**:  
    If needed, you can repeat the above steps to create more Apollo instances. This will allow you to connect multiple Artemis/Moonlight clients simultaneously and manage several virtual monitors.
+
+You can also checkout [@drajabr](https://github.com/drajabr)'s awesome toturial: https://github.com/drajabr/My-Sunshine-setup
