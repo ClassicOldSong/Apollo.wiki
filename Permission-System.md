@@ -1,4 +1,4 @@
-The new permission system allows you to customize what a client can do individually.
+The new permission system allows you to customize what a client can do individually. It may be very useful when you want to share play remotly with your friend or control screen time for your kids.
 
 ![image](https://github.com/user-attachments/assets/22b620bb-e9fc-4986-a2b6-056ca72dbc24)
 
