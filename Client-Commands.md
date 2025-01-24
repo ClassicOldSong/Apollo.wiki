@@ -10,8 +10,30 @@ Here's an example to put your computer to standby when the client disconnects:
 
 First, save the following script to `standby.ps1`
 ```pwsh
-Add-Type -AssemblyName System.Windows.Forms;
-[System.Windows.Forms.Application]::SetSuspendState([System.Windows.Forms.PowerState]::Suspend, $false, $false);
+Add-Type -AssemblyName System.Windows.Forms
+
+# Function to detect keypress during the wait
+function Wait-And-Abort-On-Keypress {
+    $timeout = 2  # Timeout in seconds
+    Write-Host "Press any key to abort in $timeout seconds..." -ForegroundColor Yellow
+    $startTime = Get-Date
+    while ((Get-Date) -lt $startTime.AddSeconds($timeout)) {
+        if ([System.Console]::KeyAvailable) {
+            Write-Host "Key press detected. Aborting script."
+            return $true
+        }
+        Start-Sleep -Milliseconds 100
+    }
+    return $false
+}
+
+# Wait for 2 seconds and check for keypress
+if (Wait-And-Abort-On-Keypress) {
+    exit
+}
+
+# Put the system to suspend state
+[System.Windows.Forms.Application]::SetSuspendState([System.Windows.Forms.PowerState]::Suspend, $false, $false)
 ```
 
 Then add the following line to disconnect command of your client:
