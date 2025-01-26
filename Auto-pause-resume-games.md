@@ -10,6 +10,6 @@ Then extract the scripts to whatever places you like, and configure your client 
 
 ![image](https://github.com/user-attachments/assets/41ef5350-e0ac-415c-9f11-ce4f49427c7b)
 
-Make sure also add the `resume.ahk` to the global undo command, or your frontmost application can get freezed upon exiting the stream.
+Make sure also add the `resume.ahk` to the global undo command, or your frontmost application can get freezed upon exiting the stream. But if you forget to run `resume` when quitting the stream, you still can find the script's tray icon and right click, exit the script, it'll also resume the paused program automatically.
 
 Then, voila! When you disconnect, the current running game will be automatically suspended, and it'll be automatically resumed once you connect back. It works every time and it is so satisfying that the game won't consume power when nobody is playing.
