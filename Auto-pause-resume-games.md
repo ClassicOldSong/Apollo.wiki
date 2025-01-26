@@ -1,0 +1,15 @@
+With Apollo you can configure [Client Commands](https://github.com/ClassicOldSong/Apollo/wiki/Client-Commands), which is handy to implement automatic pause and resume for almost any games/applications, providing a game console grade experience for your streams.
+
+One method is to use [Nyrna](https://github.com/Merrit/nyrna), but it's not very reliable since it only provides a toggle hotkey which can easily get desynced between connect/disconnect states.
+
+So I crafted a new method with [AutoHotKey](https://www.autohotkey.com/), and it worked reliably to my experience, despite Ryujinx can crash after resume.
+
+First, you need to download and install [AutoHotKey](https://www.autohotkey.com/), then you need to download the two scripts (`pause.ahk` and `resume.ahk`) from this [Gist](https://gist.github.com/ClassicOldSong/0a088d2a92a06f86e48fe328b67ec995).
+
+Then extract the scripts to whatever places you like, and configure your client like this in Apollo:
+
+![image](https://github.com/user-attachments/assets/41ef5350-e0ac-415c-9f11-ce4f49427c7b)
+
+Make sure also add the `resume.ahk` to the global undo command, or your frontmost application can get freezed upon exiting the stream.
+
+Then, voila! When you disconnect, the current running game will be automatically suspended, and it'll be automatically resumed once you connect back. It works every time and it is so satisfying that the game won't consume power when nobody is playing.
