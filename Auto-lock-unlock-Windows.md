@@ -1,3 +1,5 @@
+Edit: this method doesn't seem working now, you can try your luck but it's not recommended to use.
+
 Add the following scripts to Global Prepare Commands:
 
 Do:
