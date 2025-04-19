@@ -20,6 +20,10 @@ Here're some common causes and solutions for stutters.
   + Power saving issue on WiFi cards as well. Typically seen on MTK cards, their default behavior saves power aggressively.
   + Go to Device Manager, find your WiFi adapter, right click, select `Properties`, find `Power Saving` related options and turn them off.
 
+## **Vendor software caused issues**
+  + Some vendor installed "game optimizing" softwares can cause problems, like
+    - [Lenovo Vantage software](https://github.com/ClassicOldSong/Apollo/issues/642)
+
 ## **Other weird uncatagorized symptons**
   + AMD CPUs paired with Nvidia GPUs sometimes don't work so well. No exact cause found, nor proper solutions to this problem. Workaround is enable "Double refresh rate" mode in `Audio/Video` tab, and limit your game to the requested refresh rate using RTSS or NVCP.
   + [TBD]
