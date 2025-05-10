@@ -4,6 +4,7 @@ Here're some common causes and solutions for stutters.
   + Usually caused by frame rate mismatch, like requested 60fps but the client is only 59.94hz.
   + Checkout [Wiki](https://github.com/ClassicOldSong/Apollo/wiki/Display-Mode-Override) for instructions on how to override the requested frame rate in Apollo.
   + When the frame rate actually matches, you might need to enable VSync or limit frame rate of the game to the same as the requested refresh rate on your host. Client side VSync not that important then, the decoding latency won't go up for VSync if host side and client side matched exactly.
+  + If you’re able to use a frame limiter(like RTSS or Special-K), it’s always better than VSync. Disable VSync when you can limit your framerate.
 
 ## **Periodic hiccups**
   + Check your monitor/display cable. Some monitors/fiber HDMI cables/HDMI switches probe connections actively, they'll cause the GPU to reinitialize context every time they do so, and stream will be renintialized as well causing a big hiccup.
