@@ -1,6 +1,6 @@
 # 🌟Best practices
 
-### **Use a frame limiter on your host to limit the game frame rate to the exact match of your client's refresh rate, and disable VSync in game.**
+<h3>Use a frame limiter on your host to limit the game frame rate to the exact match of your client's refresh rate, and disable VSync in game.</h3>
 
 1. If you can't use a frame limiter, enable VSync can reduce some stuttering.
 1. If your client supports high refresh rate, always use high refresh rate. Combined with Artemis's Warp modes, this is basically a poorman's GSync/FreeSync.
