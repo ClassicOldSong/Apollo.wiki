@@ -5,7 +5,7 @@
 1. If you can't use a frame limiter, enable VSync can reduce some stuttering.
 1. If your client supports high refresh rate, always use high refresh rate. Combined with Artemis's Warp modes, this is basically a poorman's GSync/FreeSync.
 1. For devices that supports "Ultra Low Latency" mode on Artemis, choose "Balanced" for frame pacing. Latency doesn't differ much from Warp modes when Ultra Low Latency is enabled and it's more smooth.
-1. If your client supports VRR, lock the refresh rate to your target framerate on your client device. Checkout [details](#client-side-vrr-specific-settings).
+1. If your client supports VRR, lock the refresh rate to your target framerate on your client device. Checkout [details](#client-side-vrr-specific-settings) below.
 1. Always enable HDR on your client when possible, even when you're not using HDR on the host. It'll unlock 10bit mode and that's making the color banding issue way less noticable.
 1. If you encounter weird stuttering problems, checkout [Stuttering Clinic](https://github.com/ClassicOldSong/Apollo/wiki/Stuttering-Clinic) first.
 
