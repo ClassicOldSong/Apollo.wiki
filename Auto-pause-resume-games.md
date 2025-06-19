@@ -13,3 +13,6 @@ Then extract the scripts to whatever places you like, and configure the global `
 Make sure you have add the `resume.ahk` to the global undo command, or your frontmost application can get freezed upon exiting the stream. But if you forget to run `resume` when quitting the stream, you still can find the script's tray icon and right click, exit the script, it'll also resume the paused program automatically.
 
 Then, voila! When you disconnect, the current running game will be automatically suspended, and it'll be automatically resumed once you connect back. It works every time and it is so satisfying that the game won't consume power when nobody is playing.
+
+> [!NOTE]
+> The built-in Virtual Display entry does not run any scripts. It double functions as a fail safe entry if you configured any of the scripts wrong and won't start a stream, so all script executions are disabled for it. You need to use other apps.
