@@ -25,6 +25,18 @@ Here're some common causes and solutions for stutters.
   + Some vendor installed "game optimizing" softwares can cause problems, like
     - [Lenovo Vantage software](https://github.com/ClassicOldSong/Apollo/issues/642)
 
+## **Other opened software interference**
+This is discovered recently when I left Apple Music UWP version opened and started a virtual display stream. It stutters severely. But once I close Apple Music it's back to normal immediately. And then I start Apple Music again during the stream, it's fine. After I quit the stream with Apple Music running, Apple Music itself starts stuttering and eating up a whole bunch of CPU. Apple Music might uses some weird methods to draw their UI animations that causes the problem.
+
+So you can check if other running softwares can cause similar problems.
+
 ## **Other weird uncatagorized symptons**
   + AMD CPUs paired with Nvidia GPUs sometimes don't work so well. No exact cause found, nor proper solutions to this problem. Workaround is enable "Double refresh rate" mode in `Audio/Video` tab, and limit your game to the requested refresh rate using RTSS or NVCP.
   + [TBD]
+
+## Theories
+I have a theory why using real display can work stutter-free while virtual display stutters sometimes: real display drivers can get hardware interrupts from the monitor itself, which is the highest priority than anything software, so it can render things at the real highest priority. But virtual displays can't, since they don't interface with any real monitors, there's no hardware interrupts to trigger the update, and software clocks can get blocked or delayed by more important kernel tasks. This might also explain why AMD CPUs suffer more from stuttering on virtual displays, as they may handle software interrupts differently than Intel ones.
+
+So leaving the system clean without unnecessary background processes while streaming from virtual display can be important.
+
+If anyone has more understanding about how physical display drivers work, please leave your thoughts in the discussions!
