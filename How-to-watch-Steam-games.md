@@ -30,7 +30,7 @@ Note: You can totally discard the steps to setup the `MoonDeckStream` app mentio
 
 1. Follow normal steps to get the launch URL of the steam game you want to add, for example: `steam://rungameid/1091500`
 2. Add a new app in Apollo
-3. In `Commands` box, instead of pasting the URL, add `MoonDeckStream.exe` from MoonDeckBuddy's install directory to it instead
+3. In `Commands` box, instead of pasting the URL, add `MoonDeckStream.exe` from MoonDeckBuddy's install directory to it
 4. In `Detached Commands`, add `path\to\moondeck-cli-win.exe app launch 1091500`. Replace `1091500` with the actual game ID you just get. Add `--bpm` to the end of the command if you also want to launch Steam Big Picture with the game.
 5. Save the new app and enjoy.
 
