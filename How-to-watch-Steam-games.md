@@ -6,7 +6,7 @@ Here're the steps to set this up:
 
 ### 1. Prepare MoonDeck CLI
 
-1. Download and install [MoonDeck-Buddy](https://github.com/FrogTheFrog/moondeck-buddy) on the same host where you run Apollo
+1. Download and install [MoonDeckBuddy](https://github.com/FrogTheFrog/moondeck-buddy) on the same host where you run Apollo
 2. Download [moondeck-cli-win.exe](https://github.com/FrogTheFrog/moondeck/releases) and put it in a dedicated folder
 3. Open CMD or Powershell at the folder where you place `moondeck-cli-win.exe`
 4. Pair CLI to the buddy:
